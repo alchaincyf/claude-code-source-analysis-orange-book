@@ -21,7 +21,9 @@ Every choice has a reason. Those reasons are more valuable than the code itself,
 | Version | File | Pages |
 |---------|------|-------|
 | English | [Claude-Code-Source-Code-Analysis-v260411.pdf](Claude-Code-Source-Code-Analysis-v260411.pdf) | ~80 |
-| Chinese | [Claude-Code-源码解析-v260411.pdf](Claude-Code-源码解析-v260411.pdf) | ~80 |
+| Chinese | [Claude-Code-Source-Analysis-zh-v260411.pdf](Claude-Code-Source-Analysis-zh-v260411.pdf) | ~80 |
+
+> 💡 Download the PDF for the best reading experience. GitHub's online preview may not render properly.
 
 ## Table of Contents
 

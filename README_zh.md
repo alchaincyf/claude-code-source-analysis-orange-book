@@ -20,8 +20,10 @@
 
 | 版本 | 文件 | 页数 |
 |------|------|------|
-| 中文版 | [Claude-Code-源码解析-v260411.pdf](Claude-Code-源码解析-v260411.pdf) | ~80页 |
+| 中文版 | [Claude-Code-Source-Analysis-zh-v260411.pdf](Claude-Code-Source-Analysis-zh-v260411.pdf) | ~80页 |
 | English | [Claude-Code-Source-Code-Analysis-v260411.pdf](Claude-Code-Source-Code-Analysis-v260411.pdf) | ~80 |
+
+> 💡 PDF 文件建议下载后阅读，体验更佳。GitHub 在线预览可能无法完整渲染。
 
 ## 目录
 
