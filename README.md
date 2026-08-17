@@ -81,6 +81,13 @@ This book is part of the **AI Programming Orange Book Series**:
 5. *OpenClaw* -- Building your own AI
 6. *Polymarket Guide* -- Prediction markets with AI
 
+## 📚 Read Online on WorkBuddy
+
+This book is also available on WorkBuddy's knowledge base, one page per chapter — or just drop the link into your agent as context.
+
+https://www.workbuddy.cn/space/d/XFmwjvAbcxmu
+
+All orange books: https://www.workbuddy.cn/space/d/YcllWXknAUoMk6lFSWdfbI
 ## License
 
 This work is provided for educational and research purposes. The source code analysis is based on publicly available leaked code. All trademarks belong to their respective owners.
