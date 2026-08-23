@@ -85,7 +85,7 @@ This book is part of the **AI Programming Orange Book Series**:
 
 This book is also available on WorkBuddy's knowledge base, one page per chapter — or just drop the link into your agent as context.
 
-https://www.workbuddy.cn/space/d/XFmwjvAbcxmu
+https://www.workbuddy.cn/space/d/XFmwjvAbcxmujlmXdftvlK
 
 All orange books: https://www.workbuddy.cn/space/d/YcllWXknAUoMk6lFSWdfbI
 ## License
