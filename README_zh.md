@@ -4,6 +4,8 @@
 
 > 橙皮书系列 | 2026年4月 | 花叔 著
 
+> 📖 **在线网页版阅读（支持目录跳转、章节检索与移动端排版）**：[在 huasheng.ai 免费阅读全书 →](https://www.huasheng.ai/orange-books/source-code/?utm_source=github&utm_medium=readme&utm_campaign=claude-code-source-analysis-orange-book)
+
 <p align="center">
   <img src="screenshots/cover-zh.png" alt="Claude Code 源码解析 - 中文封面" width="400">
 </p>

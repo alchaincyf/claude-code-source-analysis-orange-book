@@ -4,6 +4,8 @@
 
 > Orange Book Series | April 2026 | By Huashu
 
+> 📖 **Read Online (Official Web Edition, Chinese — TOC navigation, chapter search & mobile layout):** [Read free on huasheng.ai →](https://www.huasheng.ai/orange-books/source-code/?utm_source=github&utm_medium=readme&utm_campaign=claude-code-source-analysis-orange-book)
+
 <p align="center">
   <img src="screenshots/cover-en.png" alt="Claude Code: Source Code Analysis - English Cover" width="400">
 </p>
