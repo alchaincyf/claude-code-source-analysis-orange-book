@@ -97,3 +97,5 @@ This work is provided for educational and research purposes. The source code ana
 ## Disclaimer
 
 This book is based on analysis of TypeScript source code publicly exposed during the Claude Code v2.1.88 leak in March 2026. The analysis covers client-side tool code only and does not involve model weights, training data, or user information.
+
+**More from Huashu:** [Bird Album](https://birdalbum.com/?utm_source=github&utm_medium=readme&utm_campaign=footer-claude-code-source-analysis-orange-book), an illustration of every bird species · [Sea Album](https://seaalbum.com/en/?utm_source=github&utm_medium=readme&utm_campaign=footer-claude-code-source-analysis-orange-book), sea creatures by color and type · [All projects](https://www.huasheng.ai/works/?utm_source=github&utm_medium=readme&utm_campaign=footer-claude-code-source-analysis-orange-book)
